@@ -61,7 +61,7 @@ Authors: BELAIDI Meriem, AYACHE Farah
 
 ## Reproducibility
 
-- Random seed: `RANDOM_STATE = 42`. KNN and GroupKFold are deterministic, so
+- Random seed: `RANDOM_STATE = 42`. KNN and GroupKFold are deterministic so
   all metrics are identical on every run; only the fit/predict times change
   slightly between runs.
 - The results in `results/` and the report were produced with the package
