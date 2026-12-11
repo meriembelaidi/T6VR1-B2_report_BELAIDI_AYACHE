@@ -45,9 +45,6 @@ Authors: BELAIDI Meriem, AYACHE Farah
    jupyter notebook notebook.ipynb
    ```
 
-3. Run all cells from top to bottom (Kernel > Restart & Run All).
-   The whole run takes well under a minute.
-
 ## What the notebook does (in order)
 
 1. Exploratory analysis of the raw data.
